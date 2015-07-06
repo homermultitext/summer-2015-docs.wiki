@@ -1,6 +1,6 @@
 #DSE Validating#
 
-1) Once the Virtual Machine is up and running, open the termi make sure to refresh the Virtual Machine and then change directories within the machine to the desired respository of folios to be validated
+1) Once the Virtual Machine is up and running, open the terminal. Make sure to refresh the Virtual Machine and then change directories within the machine to the desired respository of folios to be validated
 
 2) Locate the scripts directory within this respository and change into that directory. Make sure the most recent information has been pulled for this repository.
 
