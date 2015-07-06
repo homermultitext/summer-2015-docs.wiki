@@ -12,12 +12,14 @@
 
 6) Double click the file that is labeled "dse-validation-folio#.html". This will bring up the results of validation.
 
-7) The first screen will let you  whether the text attributed to this page in the indices and collections aligns with the actual folio number of the page. If there is a failure consult the indices and collections, and revalidate once fixed; otherwise, simply click the blue hypertext to see the summary of results.
+7) The first screen will let you know whether the text attributed to this page in the indices and collections aligns with the actual folio number of the page. If there is a failure consult the indices and collections, and revalidate once fixed; otherwise, simply click the blue hypertext to see the summary of results.
 
 8) Open in a separate internet window the folio you are validating.
 
 9) Once looking at the DSE results, toggle off all the color overlays. Then toggle on just one type of text color overlay, e.g. the exterior scholion overlay.
 
-10) Compare the number and position of highlighted text areas against the manuscript to ensure that every textual entity is accounted for in the image citation.
+10) Compare the number and position of highlighted text areas against the corresponding areas in the manuscript to ensure that every textual entity is accounted for in the image citation.
 
-11) Repeat this process for every type of textual entity until all have been checked. The most common error needed to be fixed will a scholion of main text line will be passed over during the image citation process. This will be clear in the validation summary since there will be a block of text without any color overlay. This can be fixed by just adding this to the appropriate index. 
+11) Repeat this process for every type of textual entity until all have been checked. The most common error needed to be fixed will be that a scholion or main text line is passed over during the image citation process. This will be clear in the validation summary since there will be a block of text without any color overlay. This can be fixed by just adding this to the appropriate index. 
+
+12) If any errors are to be fixed, fix them; then, re-run DSE validation before moving on to lexical validation.
